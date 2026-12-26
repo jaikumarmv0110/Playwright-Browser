@@ -2,6 +2,8 @@ import {test} from '@playwright/test'
 
 test("Launch",async({page})=>{
 
+    console.log("Browser Launch:")
+
     await page.goto('https://www.amazon.in/');
     await page.screenshot({path : 'Screenshots/amazon.png'})
     await page.waitForTimeout(3000);
