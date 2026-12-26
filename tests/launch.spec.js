@@ -21,6 +21,8 @@ test("Launch",async({page})=>{
 
 test("redbus",async({page})=>{
 
+    console.log("Redbus Launch:")
+
     await page.goto('https://www.redbus.in/');
     await page.screenshot({path : 'Screenshots/redbus.png'})
     await page.waitForTimeout(3000)
