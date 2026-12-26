@@ -31,5 +31,8 @@ test("redbus",async({page})=>{
      const title=page.title();
     console.log(title);
 
+    console.log("Redbus Launch Completed")
+    
+
 })
 
