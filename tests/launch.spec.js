@@ -17,6 +17,8 @@ test("Launch",async({page})=>{
    //await page.waitForTimeout(3000);
     await page.reload();
 
+    console.log("Browser Launch Completed")
+
 })
 
 test("redbus",async({page})=>{
