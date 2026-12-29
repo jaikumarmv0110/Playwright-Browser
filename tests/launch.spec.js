@@ -6,13 +6,13 @@ test("Launch",async({page})=>{
 
     await page.goto('https://www.amazon.in/');
     await page.screenshot({path : 'Screenshots/amazon.png'})
-    await page.waitForTimeout(3000);
+    //await page.waitForTimeout(3000);
      await page.goto('https://www.instagram.com/');
     await page.waitForTimeout(3000);
      await page.goto('https://sauce-demo.myshopify.com/');
     await page.waitForTimeout(3000);
     await page.goBack();
-   // await page.waitForTimeout(3000);
+  // await page.waitForTimeout(3000);
     await page.goForward();
    //await page.waitForTimeout(3000);
     await page.reload();
