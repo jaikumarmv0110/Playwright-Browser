@@ -14,7 +14,7 @@ test("Launch",async({page})=>{
     await page.goBack();
   // await page.waitForTimeout(3000);
     await page.goForward();
-   //await page.waitForTimeout(3000);
+    await page.waitForTimeout(3000);
     await page.reload();
 
 })
